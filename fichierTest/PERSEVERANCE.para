@@ -1,0 +1,12 @@
+{
+    "animation": true,
+    "autoSectors": false,
+    "autoTracks": true,
+    "bit0Color": "#ffffffff",
+    "bit1Color": "#ffff0000",
+    "bits": 10,
+    "message": "PERSEVERANCE",
+    "randomColors": true,
+    "sectors": 21,
+    "tracks": 8
+}

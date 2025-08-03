@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>resources/icon.png</file>
+        <file>resources/background.gif</file>
+        <file>translations/PROJET_PARACHUTE_fr_FR.qm</file>
+        <file>translations/PROJET_PARACHUTE_en_US.qm</file>
+        <file>translations/PROJET_PARACHUTE_es_ES.qm</file>
+    </qresource>
+</RCC>

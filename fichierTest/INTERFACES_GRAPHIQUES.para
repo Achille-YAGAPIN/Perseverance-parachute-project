@@ -1,0 +1,12 @@
+{
+    "animation": false,
+    "autoSectors": false,
+    "autoTracks": false,
+    "bit0Color": "#ffffffff",
+    "bit1Color": "#ffff0000",
+    "bits": 7,
+    "message": "INTERFACES_GRAPHIQUES",
+    "randomColors": true,
+    "sectors": 21,
+    "tracks": 8
+}
